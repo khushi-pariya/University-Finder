@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="520" viewBox="0 0 880 520" role="img" aria-label="Sample UI snapshot">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#EEF2FF" offset="0%"/>
+      <stop stop-color="#E0F2FE" offset="100%"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="520" fill="url(#bg)"/>
+  <rect x="34" y="34" width="812" height="98" rx="18" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="54" y="70" font-family="Inter, Arial" font-size="26" font-weight="700" fill="#0F172A">University Finder</text>
+  <text x="54" y="98" font-family="Inter, Arial" font-size="16" fill="#475569">Country + province search with downloadable cards</text>
+
+  <rect x="54" y="152" width="772" height="90" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="74" y="184" font-family="Inter, Arial" font-size="14" font-weight="700" fill="#0F172A">Country: Canada</text>
+  <text x="74" y="210" font-family="Inter, Arial" font-size="14" fill="#475569">Province: Ontario</text>
+  <rect x="690" y="178" width="120" height="40" rx="8" fill="#4F46E5"/>
+  <text x="710" y="204" font-family="Inter, Arial" font-size="15" font-weight="700" fill="#FFFFFF">Search</text>
+
+  <g transform="translate(54 262)">
+    <rect width="240" height="210" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="16" y="32" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#0F172A">University of Toronto</text>
+    <text x="16" y="60" font-family="Inter, Arial" font-size="14" fill="#475569">Canada • Ontario</text>
+    <text x="16" y="88" font-family="Inter, Arial" font-size="13" fill="#2563EB">www.utoronto.ca</text>
+    <rect x="16" y="152" width="150" height="34" rx="8" fill="#E2E8F0"/>
+    <text x="32" y="174" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#0F172A">Download JPEG</text>
+  </g>
+
+  <g transform="translate(314 262)">
+    <rect width="240" height="210" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="16" y="32" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#0F172A">York University</text>
+    <text x="16" y="60" font-family="Inter, Arial" font-size="14" fill="#475569">Canada • Ontario</text>
+    <text x="16" y="88" font-family="Inter, Arial" font-size="13" fill="#2563EB">www.yorku.ca</text>
+    <rect x="16" y="152" width="150" height="34" rx="8" fill="#E2E8F0"/>
+    <text x="32" y="174" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#0F172A">Download JPEG</text>
+  </g>
+
+  <g transform="translate(574 262)">
+    <rect width="240" height="210" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="16" y="32" font-family="Inter, Arial" font-size="18" font-weight="700" fill="#0F172A">McGill University</text>
+    <text x="16" y="60" font-family="Inter, Arial" font-size="14" fill="#475569">Canada • Quebec</text>
+    <text x="16" y="88" font-family="Inter, Arial" font-size="13" fill="#2563EB">www.mcgill.ca</text>
+    <rect x="16" y="152" width="150" height="34" rx="8" fill="#E2E8F0"/>
+    <text x="32" y="174" font-family="Inter, Arial" font-size="13" font-weight="700" fill="#0F172A">Download JPEG</text>
+  </g>
+</svg>
+
